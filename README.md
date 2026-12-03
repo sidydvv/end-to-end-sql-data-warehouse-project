@@ -40,9 +40,7 @@ The project follows Medallion Architecture with three layers:
 
 ## 🛠️ Technologies Used
 
-- SQL Server
-- T-SQL
-- SQL Stored Procedures
+- MySQL
 - ETL (Extract, Transform, Load)
 - Medallion Architecture
 - Star Schema
@@ -59,7 +57,7 @@ The project follows Medallion Architecture with three layers:
 
 ## 📊 Project Architecture Diagram
 
-![Data Warehouse Architecture](docs/data_architecture.png)
+![Data Warehouse High-Level Architecture](doc/Data%20Warehouse%20High-Level%20Architecture.png)
 
 ## 📈 Expected Outcomes
 
