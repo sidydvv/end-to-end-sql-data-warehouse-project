@@ -45,6 +45,7 @@ The project follows Medallion Architecture with three layers:
 - Medallion Architecture
 - Star Schema
 - Data Cleaning and Transformation
+- ![Modern Data Warehouse Flow](doc/Modern%20Data%20Warehouse%20Flow.png)
 
 ## 📂 Project Workflow
 
